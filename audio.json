@@ -1,0 +1,1215 @@
+{
+ "schema": 2,
+ "subjects": [
+  {
+   "key": "prim1-arabic",
+   "stage": "primary",
+   "grade": "الصف الأول الابتدائي",
+   "term": "الفصل الدراسى الأول",
+   "subject": "اللغة العربية",
+   "note": "دروس صوتية على منهج الوزارة — الشرح بالمصري",
+   "lessons": [
+    {
+     "id": "ar1t1e01",
+     "n": 1,
+     "title": "تمهيد الوحدة الأولى «أسرتي»",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e01.m4a",
+     "size": 1380706,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e01.json"
+    },
+    {
+     "id": "ar1t1e02",
+     "n": 2,
+     "title": "الألف",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e02.m4a",
+     "size": 1340417,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e02.json"
+    },
+    {
+     "id": "ar1t1e03",
+     "n": 3,
+     "title": "الباء",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e03.m4a",
+     "size": 1181983,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e03.json"
+    },
+    {
+     "id": "ar1t1e04",
+     "n": 4,
+     "title": "الميم",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e04.m4a",
+     "size": 1268570,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e04.json"
+    },
+    {
+     "id": "ar1t1e05",
+     "n": 5,
+     "title": "الحاء",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e05.m4a",
+     "size": 1204839,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e05.json"
+    },
+    {
+     "id": "ar1t1e06",
+     "n": 6,
+     "title": "الجيم",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e06.m4a",
+     "size": 1348088,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e06.json"
+    },
+    {
+     "id": "ar1t1e07",
+     "n": 7,
+     "title": "الدال",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e07.m4a",
+     "size": 1156307,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e07.json"
+    },
+    {
+     "id": "ar1t1e08",
+     "n": 8,
+     "title": "الخاء",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e08.m4a",
+     "size": 1230728,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e08.json"
+    },
+    {
+     "id": "ar1t1e09",
+     "n": 9,
+     "title": "التاء",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e09.m4a",
+     "size": 1220689,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e09.json"
+    },
+    {
+     "id": "ar1t1e10",
+     "n": 10,
+     "title": "تمهيد الوحدة الثانية «حيواناتي»",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e10.m4a",
+     "size": 1313746,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e10.json"
+    },
+    {
+     "id": "ar1t1e11",
+     "n": 11,
+     "title": "اللام",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e11.m4a",
+     "size": 1275269,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e11.json"
+    },
+    {
+     "id": "ar1t1e12",
+     "n": 12,
+     "title": "السين",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e12.m4a",
+     "size": 1215957,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e12.json"
+    },
+    {
+     "id": "ar1t1e13",
+     "n": 13,
+     "title": "النون",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e13.m4a",
+     "size": 1132370,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e13.json"
+    },
+    {
+     "id": "ar1t1e14",
+     "n": 14,
+     "title": "الراء",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e14.m4a",
+     "size": 1345434,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e14.json"
+    },
+    {
+     "id": "ar1t1e15",
+     "n": 15,
+     "title": "الفاء",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e15.m4a",
+     "size": 1291052,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e15.json"
+    },
+    {
+     "id": "ar1t1e16",
+     "n": 16,
+     "title": "الكاف",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e16.m4a",
+     "size": 1166220,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e16.json"
+    },
+    {
+     "id": "ar1t1e17",
+     "n": 17,
+     "title": "القاف",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e17.m4a",
+     "size": 1362013,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e17.json"
+    },
+    {
+     "id": "ar1t1e18",
+     "n": 18,
+     "title": "تمهيد الوحدة الثالثة «أجزاء جسمي»",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e18.m4a",
+     "size": 1323648,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e18.json"
+    },
+    {
+     "id": "ar1t1e19",
+     "n": 19,
+     "title": "الياء",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e19.m4a",
+     "size": 1258811,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e19.json"
+    },
+    {
+     "id": "ar1t1e20",
+     "n": 20,
+     "title": "العين",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e20.m4a",
+     "size": 1253505,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e20.json"
+    },
+    {
+     "id": "ar1t1e21",
+     "n": 21,
+     "title": "الشين",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e21.m4a",
+     "size": 1290515,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e21.json"
+    },
+    {
+     "id": "ar1t1e22",
+     "n": 22,
+     "title": "الواو",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e22.m4a",
+     "size": 1344800,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e22.json"
+    },
+    {
+     "id": "ar1t1e23",
+     "n": 23,
+     "title": "الهاء",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e23.m4a",
+     "size": 1238490,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e23.json"
+    },
+    {
+     "id": "ar1t1e24",
+     "n": 24,
+     "title": "الذال",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e24.m4a",
+     "size": 1302969,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e24.json"
+    },
+    {
+     "id": "ar1t1e25",
+     "n": 25,
+     "title": "الظاء",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e25.m4a",
+     "size": 1232107,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e25.json"
+    },
+    {
+     "id": "ar1t1e26",
+     "n": 26,
+     "title": "تمهيد الوحدة الرابعة «مدرستي»",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e26.m4a",
+     "size": 1285410,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e26.json"
+    },
+    {
+     "id": "ar1t1e27",
+     "n": 27,
+     "title": "الزاي",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e27.m4a",
+     "size": 1193823,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e27.json"
+    },
+    {
+     "id": "ar1t1e28",
+     "n": 28,
+     "title": "الطاء",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e28.m4a",
+     "size": 1262417,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e28.json"
+    },
+    {
+     "id": "ar1t1e29",
+     "n": 29,
+     "title": "الصاد",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e29.m4a",
+     "size": 1221787,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e29.json"
+    },
+    {
+     "id": "ar1t1e30",
+     "n": 30,
+     "title": "الضاد",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e30.m4a",
+     "size": 1149595,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e30.json"
+    },
+    {
+     "id": "ar1t1e31",
+     "n": 31,
+     "title": "الثاء",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e31.m4a",
+     "size": 1295224,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e31.json"
+    },
+    {
+     "id": "ar1t1e32",
+     "n": 32,
+     "title": "الغين",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e32.m4a",
+     "size": 1294864,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ar1t1e32.json"
+    }
+   ]
+  },
+  {
+   "key": "prep3-social",
+   "stage": "prep",
+   "grade": "الصف الثالث الإعدادي",
+   "term": "الفصل الدراسى الأول",
+   "subject": "الدراسات الاجتماعية",
+   "note": "دروس صوتية على منهج الوزارة",
+   "lessons": [
+    {
+     "id": "ss3t1l1",
+     "n": 1,
+     "title": "موقع ومظاهر سطح قارات العالم الجديد",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ss3t1l1.m4a",
+     "size": 3761077,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ss3t1l1.json"
+    },
+    {
+     "id": "ss3t1l2",
+     "n": 2,
+     "title": "الحضارات القديمة في الأمريكيتين",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ss3t1l2.m4a",
+     "size": 3779920
+    },
+    {
+     "id": "ss3t1l3",
+     "n": 3,
+     "title": "الكشوف الجغرافية",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ss3t1l3.m4a",
+     "size": 3906832
+    },
+    {
+     "id": "ss3t1l4",
+     "n": 4,
+     "title": "تولية محمد علي",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ss3t1l4.m4a",
+     "size": 4145643
+    },
+    {
+     "id": "ss3t1l5",
+     "n": 5,
+     "title": "بناء الدولة الحديثة",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ss3t1l5.m4a",
+     "size": 3181282
+    },
+    {
+     "id": "ss3t1l6",
+     "n": 6,
+     "title": "خلفاء محمد علي",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/ss3t1l6.m4a",
+     "size": 3413423
+    }
+   ]
+  },
+  {
+   "key": "prim1-math",
+   "stage": "primary",
+   "grade": "الصف الأول الابتدائي",
+   "term": "الفصل الدراسى الأول",
+   "subject": "الرياضيات باللغة العربية",
+   "note": "دروس صوتية على منهج الوزارة — الشرح بالمصري",
+   "lessons": [
+    {
+     "id": "prim1-math-l01",
+     "n": 1,
+     "title": "كم العدد؟",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l01.m4a",
+     "size": 1405016,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l01.json"
+    },
+    {
+     "id": "prim1-math-l02",
+     "n": 2,
+     "title": "الأعداد من ١ إلى ٥",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l02.m4a",
+     "size": 1468000,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l02.json"
+    },
+    {
+     "id": "prim1-math-l03",
+     "n": 3,
+     "title": "هيا نعد! (من ١ إلى ٥)",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l03.m4a",
+     "size": 1293500,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l03.json"
+    },
+    {
+     "id": "prim1-math-l04",
+     "n": 4,
+     "title": "ما مكونات العدد ٥؟",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l04.m4a",
+     "size": 1487480,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l04.json"
+    },
+    {
+     "id": "prim1-math-l05",
+     "n": 5,
+     "title": "الأعداد من ٦ إلى ١٠",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l05.m4a",
+     "size": 1822025,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l05.json"
+    },
+    {
+     "id": "prim1-math-l06",
+     "n": 6,
+     "title": "هيا نعد! (من ٦ إلى ١٠)",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l06.m4a",
+     "size": 1729558,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l06.json"
+    },
+    {
+     "id": "prim1-math-l07",
+     "n": 7,
+     "title": "ما مكونات العدد ٦؟",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l07.m4a",
+     "size": 1355177,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l07.json"
+    },
+    {
+     "id": "prim1-math-l08",
+     "n": 8,
+     "title": "ما مكونات العدد ٧؟",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l08.m4a",
+     "size": 1285607,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l08.json"
+    },
+    {
+     "id": "prim1-math-l09",
+     "n": 9,
+     "title": "ما مكونات العدد ٨؟",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l09.m4a",
+     "size": 1445605,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l09.json"
+    },
+    {
+     "id": "prim1-math-l10",
+     "n": 10,
+     "title": "ما مكونات العدد ٩؟",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l10.m4a",
+     "size": 1343604,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l10.json"
+    },
+    {
+     "id": "prim1-math-l11",
+     "n": 11,
+     "title": "ما مكونات العدد ١٠؟",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l11.m4a",
+     "size": 1458175,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l11.json"
+    },
+    {
+     "id": "prim1-math-l12",
+     "n": 12,
+     "title": "هيا نقارن الأعداد",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l12.m4a",
+     "size": 1454265,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l12.json"
+    },
+    {
+     "id": "prim1-math-l13",
+     "n": 13,
+     "title": "العدد صفر",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l13.m4a",
+     "size": 1245079,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l13.json"
+    },
+    {
+     "id": "prim1-math-l14",
+     "n": 14,
+     "title": "حدد الموقع: أمام وخلف",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l14.m4a",
+     "size": 1468543,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l14.json"
+    },
+    {
+     "id": "prim1-math-l15",
+     "n": 15,
+     "title": "أين هو؟ أعلى وأسفل ويمين ويسار",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l15.m4a",
+     "size": 1572016,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l15.json"
+    },
+    {
+     "id": "prim1-math-l16",
+     "n": 16,
+     "title": "الجمع (الجزء الأول)",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l16.m4a",
+     "size": 1379746,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l16.json"
+    },
+    {
+     "id": "prim1-math-l17",
+     "n": 17,
+     "title": "الجمع (الجزء الثاني): كم العدد الإجمالي؟",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l17.m4a",
+     "size": 1579339,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l17.json"
+    },
+    {
+     "id": "prim1-math-l18",
+     "n": 18,
+     "title": "الجمع مع العدد صفر",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l18.m4a",
+     "size": 1621775,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l18.json"
+    },
+    {
+     "id": "prim1-math-l19",
+     "n": 19,
+     "title": "قصص الجمع",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l19.m4a",
+     "size": 1357591,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l19.json"
+    },
+    {
+     "id": "prim1-math-l20",
+     "n": 20,
+     "title": "الطرح (الجزء الأول)",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l20.m4a",
+     "size": 1274362,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l20.json"
+    },
+    {
+     "id": "prim1-math-l21",
+     "n": 21,
+     "title": "الطرح (الجزء الثاني): كم تبقى؟",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l21.m4a",
+     "size": 1146570,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l21.json"
+    },
+    {
+     "id": "prim1-math-l22",
+     "n": 22,
+     "title": "الطرح مع العدد صفر",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l22.m4a",
+     "size": 1170362,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l22.json"
+    },
+    {
+     "id": "prim1-math-l23",
+     "n": 23,
+     "title": "ما الفرق؟",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l23.m4a",
+     "size": 995483,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l23.json"
+    },
+    {
+     "id": "prim1-math-l24",
+     "n": 24,
+     "title": "قصص الطرح",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l24.m4a",
+     "size": 748225,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l24.json"
+    },
+    {
+     "id": "prim1-math-l25",
+     "n": 25,
+     "title": "أيّهما أطول؟",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l25.m4a",
+     "size": 843742,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l25.json"
+    },
+    {
+     "id": "prim1-math-l26",
+     "n": 26,
+     "title": "كيف يمكننا القياس؟",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l26.m4a",
+     "size": 719347,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l26.json"
+    },
+    {
+     "id": "prim1-math-l27",
+     "n": 27,
+     "title": "هيا نقارن الأطوال",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l27.m4a",
+     "size": 807887,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l27.json"
+    },
+    {
+     "id": "prim1-math-l28",
+     "n": 28,
+     "title": "تمثيل البيانات بالصور",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l28.m4a",
+     "size": 859417,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l28.json"
+    },
+    {
+     "id": "prim1-math-l29",
+     "n": 29,
+     "title": "ما نتعلمه من النتائج",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l29.m4a",
+     "size": 832583,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l29.json"
+    },
+    {
+     "id": "prim1-math-l30",
+     "n": 30,
+     "title": "هيّا نقارن النتائج",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l30.m4a",
+     "size": 823855,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l30.json"
+    },
+    {
+     "id": "prim1-math-l31",
+     "n": 31,
+     "title": "الأعداد حتى ٢٠",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l31.m4a",
+     "size": 1054277,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l31.json"
+    },
+    {
+     "id": "prim1-math-l32",
+     "n": 32,
+     "title": "عشرة وعدد ما (من ١ إلى ١٠)",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l32.m4a",
+     "size": 904408,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l32.json"
+    },
+    {
+     "id": "prim1-math-l33",
+     "n": 33,
+     "title": "خط الأعداد",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l33.m4a",
+     "size": 1015273,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l33.json"
+    },
+    {
+     "id": "prim1-math-l34",
+     "n": 34,
+     "title": "جمع وطرح الأعداد (الجزء الأول)",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l34.m4a",
+     "size": 1319599,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l34.json"
+    },
+    {
+     "id": "prim1-math-l35",
+     "n": 35,
+     "title": "جمع وطرح الأعداد (الجزء الثاني)",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l35.m4a",
+     "size": 1306476,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l35.json"
+    },
+    {
+     "id": "prim1-math-l36",
+     "n": 36,
+     "title": "الأعداد الأكبر من ٢٠",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l36.m4a",
+     "size": 1037563,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l36.json"
+    },
+    {
+     "id": "prim1-math-l37",
+     "n": 37,
+     "title": "قراءة الوقت على الساعة",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l37.m4a",
+     "size": 971476,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l37.json"
+    },
+    {
+     "id": "prim1-math-l38",
+     "n": 38,
+     "title": "جمع ثلاثة أعداد",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l38.m4a",
+     "size": 1113289,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l38.json"
+    },
+    {
+     "id": "prim1-math-l39",
+     "n": 39,
+     "title": "طرح ثلاثة أعداد",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l39.m4a",
+     "size": 1369958,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l39.json"
+    },
+    {
+     "id": "prim1-math-l40",
+     "n": 40,
+     "title": "الحساب باستخدام ثلاثة أعداد",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l40.m4a",
+     "size": 1195577,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/prim1-math-l40.json"
+    }
+   ]
+  },
+  {
+   "key": "prim2-math",
+   "stage": "primary",
+   "grade": "الصف الثاني الابتدائي",
+   "term": "الفصل الدراسي الأول",
+   "subject": "الرياضيات باللغة العربية",
+   "note": "دروس صوتية على منهج الوزارة — الشرح بالمصري",
+   "lessons": [
+    {
+     "id": "mth2-01",
+     "n": 1,
+     "title": "الرسوم البيانية والجداول",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-01.m4a",
+     "size": 1440887,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-01.json"
+    },
+    {
+     "id": "mth2-02",
+     "n": 2,
+     "title": "هيا نقرأ الرسوم البيانية والجداول",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-02.m4a",
+     "size": 1428866,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-02.json"
+    },
+    {
+     "id": "mth2-03",
+     "n": 3,
+     "title": "هيا نقارن بين الرسوم البيانية",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-03.m4a",
+     "size": 1691055,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-03.json"
+    },
+    {
+     "id": "mth2-04",
+     "n": 4,
+     "title": "الجمع الرأسي (الجزء الأول)",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-04.m4a",
+     "size": 1909734,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-04.json"
+    },
+    {
+     "id": "mth2-05",
+     "n": 5,
+     "title": "الجمع الرأسي (الجزء الثاني)",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-05.m4a",
+     "size": 1117145,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-05.json"
+    },
+    {
+     "id": "mth2-06",
+     "n": 6,
+     "title": "الجمع الرأسي (الجزء الثالث)",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-06.m4a",
+     "size": 1512712,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-06.json"
+    },
+    {
+     "id": "mth2-07",
+     "n": 7,
+     "title": "الجمع الرأسي (الجزء الرابع)",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-07.m4a",
+     "size": 1243447,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-07.json"
+    },
+    {
+     "id": "mth2-08",
+     "n": 8,
+     "title": "الجمع الرأسي (الجزء الخامس)",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-08.m4a",
+     "size": 1396401,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-08.json"
+    },
+    {
+     "id": "mth2-09",
+     "n": 9,
+     "title": "الطرح الرأسي (الجزء الأول)",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-09.m4a",
+     "size": 1672131,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-09.json"
+    },
+    {
+     "id": "mth2-10",
+     "n": 10,
+     "title": "قيد المراجعة",
+     "status": "pending"
+    },
+    {
+     "id": "mth2-11",
+     "n": 11,
+     "title": "قيد المراجعة",
+     "status": "pending"
+    },
+    {
+     "id": "mth2-12",
+     "n": 12,
+     "title": "قيد المراجعة",
+     "status": "pending"
+    },
+    {
+     "id": "mth2-13",
+     "n": 13,
+     "title": "قيد المراجعة",
+     "status": "pending"
+    }
+   ]
+  },
+  {
+   "key": "prim1-english",
+   "stage": "primary",
+   "grade": "الصف الأول الابتدائي",
+   "term": "الفصل الدراسى الأول",
+   "subject": "اللغة الإنجليزية",
+   "note": "دروس صوتية على منهج الوزارة — الشرح بالمصري",
+   "lessons": [
+    {
+     "id": "eng1-01",
+     "n": 1,
+     "title": "الدرس ٠١",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-01.m4a",
+     "size": 835355,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-01.json"
+    },
+    {
+     "id": "eng1-02",
+     "n": 2,
+     "title": "الدرس ٠٢",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-02.m4a",
+     "size": 801514,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-02.json"
+    },
+    {
+     "id": "eng1-03",
+     "n": 3,
+     "title": "الدرس ٠٣",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-03.m4a",
+     "size": 700127,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-03.json"
+    },
+    {
+     "id": "eng1-04",
+     "n": 4,
+     "title": "الدرس ٠٤",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-04.m4a",
+     "size": 588345,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-04.json"
+    },
+    {
+     "id": "eng1-05",
+     "n": 5,
+     "title": "الدرس ٠٥",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-05.m4a",
+     "size": 960693,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-05.json"
+    },
+    {
+     "id": "eng1-06",
+     "n": 6,
+     "title": "الدرس ٠٦",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-06.m4a",
+     "size": 777015,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-06.json"
+    },
+    {
+     "id": "eng1-07",
+     "n": 7,
+     "title": "الدرس ٠٧",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-07.m4a",
+     "size": 856985,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-07.json"
+    },
+    {
+     "id": "eng1-08",
+     "n": 8,
+     "title": "الدرس ٠٨",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-08.m4a",
+     "size": 577704,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-08.json"
+    },
+    {
+     "id": "eng1-09",
+     "n": 9,
+     "title": "الدرس ٠٩",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-09.m4a",
+     "size": 709026,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-09.json"
+    },
+    {
+     "id": "eng1-10",
+     "n": 10,
+     "title": "الدرس ١٠",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-10.m4a",
+     "size": 838840,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-10.json"
+    },
+    {
+     "id": "eng1-11",
+     "n": 11,
+     "title": "الدرس ١١",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-11.m4a",
+     "size": 884731,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-11.json"
+    },
+    {
+     "id": "eng1-12",
+     "n": 12,
+     "title": "الدرس ١٢",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-12.m4a",
+     "size": 696858,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-12.json"
+    },
+    {
+     "id": "eng1-13",
+     "n": 13,
+     "title": "الدرس ١٣",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-13.m4a",
+     "size": 779471,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-13.json"
+    },
+    {
+     "id": "eng1-14",
+     "n": 14,
+     "title": "الدرس ١٤",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-14.m4a",
+     "size": 692828,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-14.json"
+    },
+    {
+     "id": "eng1-15",
+     "n": 15,
+     "title": "الدرس ١٥",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-15.m4a",
+     "size": 789689,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-15.json"
+    },
+    {
+     "id": "eng1-16",
+     "n": 16,
+     "title": "الدرس ١٦",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-16.m4a",
+     "size": 772733,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-16.json"
+    },
+    {
+     "id": "eng1-17",
+     "n": 17,
+     "title": "الدرس ١٧",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-17.m4a",
+     "size": 812772,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-17.json"
+    },
+    {
+     "id": "eng1-18",
+     "n": 18,
+     "title": "الدرس ١٨",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-18.m4a",
+     "size": 783106,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-18.json"
+    },
+    {
+     "id": "eng1-19",
+     "n": 19,
+     "title": "الدرس ١٩",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-19.m4a",
+     "size": 724401,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-19.json"
+    },
+    {
+     "id": "eng1-20",
+     "n": 20,
+     "title": "الدرس ٢٠",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-20.m4a",
+     "size": 819787,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-20.json"
+    },
+    {
+     "id": "eng1-21",
+     "n": 21,
+     "title": "الدرس ٢١",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-21.m4a",
+     "size": 720499,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-21.json"
+    },
+    {
+     "id": "eng1-22",
+     "n": 22,
+     "title": "الدرس ٢٢",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-22.m4a",
+     "size": 844422,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-22.json"
+    },
+    {
+     "id": "eng1-23",
+     "n": 23,
+     "title": "الدرس ٢٣",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-23.m4a",
+     "size": 833576,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-23.json"
+    },
+    {
+     "id": "eng1-24",
+     "n": 24,
+     "title": "الدرس ٢٤",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-24.m4a",
+     "size": 824786,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng1-24.json"
+    }
+   ]
+  },
+  {
+   "key": "prim1-religion",
+   "stage": "primary",
+   "grade": "الصف الأول الابتدائي",
+   "term": "الفصل الدراسى الأول",
+   "subject": "التربية الدينية الإسلامية",
+   "note": "دروس صوتية على منهج الوزارة — الشرح بالمصري",
+   "lessons": [
+    {
+     "id": "rel1-01",
+     "n": 1,
+     "title": "الله تعالى الخالق",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-01.m4a",
+     "size": 1199752,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-01.json"
+    },
+    {
+     "id": "rel1-02",
+     "n": 2,
+     "title": "سورة الفاتحة",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-02.m4a",
+     "size": 1802499,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-02.json"
+    },
+    {
+     "id": "rel1-03",
+     "n": 3,
+     "title": "سورة الإخلاص والفلق والناس",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-03.m4a",
+     "size": 1250526,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-03.json"
+    },
+    {
+     "id": "rel1-04",
+     "n": 4,
+     "title": "أركان الإسلام",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-04.m4a",
+     "size": 1487235,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-04.json"
+    },
+    {
+     "id": "rel1-05",
+     "n": 5,
+     "title": "مولد النبي محمد",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-05.m4a",
+     "size": 1911054,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-05.json"
+    },
+    {
+     "id": "rel1-06",
+     "n": 6,
+     "title": "آدم عليه السلام",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-06.m4a",
+     "size": 1652702,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-06.json"
+    },
+    {
+     "id": "rel1-07",
+     "n": 7,
+     "title": "إلقاء السلام",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-07.m4a",
+     "size": 1282253,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-07.json"
+    },
+    {
+     "id": "rel1-08",
+     "n": 8,
+     "title": "لماذا خلقنا الله",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-08.m4a",
+     "size": 1693487,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-08.json"
+    },
+    {
+     "id": "rel1-09",
+     "n": 9,
+     "title": "سورة المسد",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-09.m4a",
+     "size": 1589004,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-09.json"
+    },
+    {
+     "id": "rel1-10",
+     "n": 10,
+     "title": "النصر والكافرون",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-10.m4a",
+     "size": 1066933,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-10.json"
+    },
+    {
+     "id": "rel1-11",
+     "n": 11,
+     "title": "الطهارة والوضوء",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-11.m4a",
+     "size": 984729,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-11.json"
+    },
+    {
+     "id": "rel1-12",
+     "n": 12,
+     "title": "طفولة النبي",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-12.m4a",
+     "size": 833544,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-12.json"
+    },
+    {
+     "id": "rel1-13",
+     "n": 13,
+     "title": "نبي الله إدريس",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-13.m4a",
+     "size": 634771,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-13.json"
+    },
+    {
+     "id": "rel1-14",
+     "n": 14,
+     "title": "إتقان العمل",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-14.m4a",
+     "size": 708813,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-14.json"
+    },
+    {
+     "id": "rel1-15",
+     "n": 15,
+     "title": "الله الواحد",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-15.m4a",
+     "size": 633786,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-15.json"
+    },
+    {
+     "id": "rel1-16",
+     "n": 16,
+     "title": "سورة قريش",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-16.m4a",
+     "size": 826122,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-16.json"
+    },
+    {
+     "id": "rel1-17",
+     "n": 17,
+     "title": "الماعون والكوثر",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-17.m4a",
+     "size": 1142359,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-17.json"
+    },
+    {
+     "id": "rel1-18",
+     "n": 18,
+     "title": "الصلاة",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-18.m4a",
+     "size": 661695,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-18.json"
+    },
+    {
+     "id": "rel1-19",
+     "n": 19,
+     "title": "طفولة النبي ٢",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-19.m4a",
+     "size": 645646,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-19.json"
+    },
+    {
+     "id": "rel1-20",
+     "n": 20,
+     "title": "نبي الله نوح",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-20.m4a",
+     "size": 937400,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-20.json"
+    },
+    {
+     "id": "rel1-21",
+     "n": 21,
+     "title": "الصدق والأمانة",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-21.m4a",
+     "size": 625222,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel1-21.json"
+    }
+   ]
+  },
+  {
+   "key": "prim2-religion",
+   "stage": "primary",
+   "grade": "الصف الثاني الابتدائي",
+   "term": "الفصل الدراسي الأول",
+   "subject": "التربية الدينية الإسلامية",
+   "note": "دروس صوتية على منهج الوزارة — الشرح بالمصري",
+   "lessons": [
+    {
+     "id": "rel2-01",
+     "n": 1,
+     "title": "الله تعالى (السميع)",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel2-01.m4a",
+     "size": 1870709,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel2-01.json"
+    },
+    {
+     "id": "rel2-02",
+     "n": 2,
+     "title": "سورة القدر",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel2-02.m4a",
+     "size": 2602718,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel2-02.json"
+    },
+    {
+     "id": "rel2-03",
+     "n": 3,
+     "title": "سورة البينة",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel2-03.m4a",
+     "size": 1576045,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel2-03.json"
+    },
+    {
+     "id": "rel2-04",
+     "n": 4,
+     "title": "الأذان",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel2-04.m4a",
+     "size": 1373724,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel2-04.json"
+    },
+    {
+     "id": "rel2-05",
+     "n": 5,
+     "title": "نزول الوحي على النبي",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel2-05.m4a",
+     "size": 2003746,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel2-05.json"
+    },
+    {
+     "id": "rel2-06",
+     "n": 6,
+     "title": "نبي الله شعيب",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel2-06.m4a",
+     "size": 2129290,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel2-06.json"
+    },
+    {
+     "id": "rel2-07",
+     "n": 7,
+     "title": "التوكل على الله",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel2-07.m4a",
+     "size": 2161342,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel2-07.json"
+    },
+    {
+     "id": "rel2-08",
+     "n": 8,
+     "title": "مراجعة الوحدة الأولى",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel2-08.m4a",
+     "size": 2020611,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel2-08.json"
+    }
+   ]
+  }
+ ],
+ "updated_at": "2026-12-17"
+}
