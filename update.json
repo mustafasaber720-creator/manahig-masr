@@ -1,7 +1,8 @@
 {
- "versionCode": 42,
- "versionName": "3.21",
+ "versionCode": 43,
+ "versionName": "3.22",
  "size": 103620,
- "apkUrl": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/v3.21/manahig-masr-3.21.apk",
- "notes": "كل الدروس بقت من GitHub — مفيش أي لينك درايف. اتضافت دين إسلامي تانية ابتدائي (٨ دروس) ورياضيات تانية ابتدائي (١–٩)، ولوحات جديدة للجمع والطرح الرأسي. والتطبيق بينزّل اللوحات مع الصوت عشان الدرس يشتغل أوفلاين."
+ "force": true,
+ "apkUrl": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/v3.22/manahig-masr-3.22.apk",
+ "notes": "لازم تحدّث علشان الدروس تشتغل: الدروس بقت من GitHub (مفيش درايف)، ودين ورياضيات تانية ابتدائي اتضافوا، ولوحات الجمع والطرح الرأسي"
 }
