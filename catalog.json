@@ -1,0 +1,3019 @@
+{
+ "schema": 1,
+ "year": "2026/2027",
+ "generated_at": "2026-12-17",
+ "source": {
+  "moe": "https://ellibrary.moe.gov.eg/books/",
+  "mirror": "https://studentbooks.moe.gov.eg/books/"
+ },
+ "note": "الكتب ملك وزارة التربية والتعليم والتعليم الفني، والتطبيق بيفتحها من مصدرها الرسمي.",
+ "stages": [
+  {
+   "id": "kg",
+   "name": "رياض أطفال",
+   "source": "moe",
+   "grades": [
+    {
+     "name": "كي جي ١",
+     "terms": [
+      {
+       "name": "الفصل الدراسي الأول",
+       "subjects": [
+        {
+         "name": "اللغة الإنجليزية",
+         "books": [
+          {
+           "id": "English_language_kg1_t1-3120b23c",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/KG/KG1/Term1/StudentBook/English_language_kg1_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية",
+         "books": [
+          {
+           "id": "Arabic_langugae_kg1_t1-b9832119",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/KG/KG1/Term1/StudentBook/Arabic_langugae_kg1_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        }
+       ],
+       "status": "ready"
+      },
+      {
+       "name": "الفصل الدراسي الثاني",
+       "status": "pending",
+       "subjects": []
+      }
+     ],
+     "src_name": "مستوى أول",
+     "status": "ready"
+    },
+    {
+     "name": "كي جي ٢",
+     "terms": [
+      {
+       "name": "الفصل الدراسي الأول",
+       "subjects": [
+        {
+         "name": "اللغة الإنجليزية",
+         "books": [
+          {
+           "id": "English_language_kg2_t1-cb431a73",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/KG/KG2/Term1/StudentBook/English_language_kg2_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية",
+         "books": [
+          {
+           "id": "Arabic_langugae_kg2_t1-531c1497",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/KG/KG2/Term1/StudentBook/Arabic_langugae_kg2_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        }
+       ],
+       "status": "ready"
+      },
+      {
+       "name": "الفصل الدراسي الثاني",
+       "status": "pending",
+       "subjects": []
+      }
+     ],
+     "src_name": "مستوى ثان",
+     "status": "ready"
+    }
+   ]
+  },
+  {
+   "id": "primary",
+   "name": "الابتدائية",
+   "source": "moe",
+   "grades": [
+    {
+     "name": "الصف الأول الابتدائي",
+     "terms": [
+      {
+       "name": "الفصل الدراسي الأول",
+       "subjects": [
+        {
+         "name": "التربية الدينية الإسلامية",
+         "books": [
+          {
+           "id": "Islamic_religion_prim1_t1-081d2c28",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Islamic_religion_prim1_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الدينية المسيحية",
+         "books": [
+          {
+           "id": "Cristian_religion_prim1_t1-ee8dc3ed",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Cristian_religion_prim1_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Math_EN_P1_T1-7f39e48a",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Math_EN_P1_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة العربية",
+         "books": [
+          {
+           "id": "Math_Ar_prim1_t1-d55cac1c",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Math_Ar_prim1_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Math_FR_P1_T1-b0db4f2a",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Math_FR_P1_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية",
+         "books": [
+          {
+           "id": "index_html-f6adc655",
+           "title": "محتوى تفاعلي",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/InteractiveContent/English_prim1_t1/index.html"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية-لغة أجنبية أولى",
+         "books": [
+          {
+           "id": "English_language_prim1_t1-2a5d8e7a",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/English_language_prim1_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية",
+         "books": [
+          {
+           "id": "Arabic_language_prim1_t1-11654319",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Arabic_language_prim1_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        }
+       ],
+       "status": "ready"
+      },
+      {
+       "name": "الفصل الدراسي الثاني",
+       "status": "pending",
+       "subjects": []
+      }
+     ],
+     "status": "ready"
+    },
+    {
+     "name": "الصف الثاني الابتدائي",
+     "terms": [
+      {
+       "name": "الفصل الدراسي الأول",
+       "subjects": [
+        {
+         "name": "التربية الدينية الإسلامية",
+         "books": [
+          {
+           "id": "Islamic_religion_prim2_t1-41cf2ecc",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Islamic_religion_prim2_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الدينية المسيحية",
+         "books": [
+          {
+           "id": "Cristian_religion_prim2_t1-c4890600",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Cristian_religion_prim2_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Math_EN_P2_T1-27918c00",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Math_EN_P2_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة العربية",
+         "books": [
+          {
+           "id": "Math_Ar_prim2_t1-ad72f104",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Math_Ar_prim2_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية-لغة أجنبية أولى",
+         "books": [
+          {
+           "id": "English_language_prim2_t1-88e0beeb",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/English_language_prim2_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية",
+         "books": [
+          {
+           "id": "Arabic_language_prim2_t1-7c19c34e",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Arabic_language_prim2_t1.pdf"
+          },
+          {
+           "id": "index_html-40cc66c3",
+           "title": "محتوى تفاعلي",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/InteractiveContent/Arabic_prim2_t1/index.html"
+          }
+         ],
+         "status": "ready"
+        }
+       ],
+       "status": "ready"
+      },
+      {
+       "name": "الفصل الدراسي الثاني",
+       "status": "pending",
+       "subjects": []
+      }
+     ],
+     "status": "ready"
+    },
+    {
+     "name": "الصف الثالث الابتدائي",
+     "terms": [
+      {
+       "name": "الفصل الدراسي الأول",
+       "subjects": [
+        {
+         "name": "التربية الدينية الإسلامية",
+         "books": [
+          {
+           "id": "Islamic_religion_prim3_t1-79c85268",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary3/Term1/StudentBook/Islamic_religion_prim3_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الدينية المسيحية",
+         "books": [
+          {
+           "id": "Cristian_religion_prim3_t1-56c9c4ff",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary3/Term1/StudentBook/Cristian_religion_prim3_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Math_EN_P3_T1-77908401",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary3/Term1/StudentBook/Math_EN_P3_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة العربية",
+         "books": [
+          {
+           "id": "Math_Ar_prim3_t1-8caf13a1",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary3/Term1/StudentBook/Math_Ar_prim3_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Math_FR_P3_T1-e05a30e1",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary3/Term1/StudentBook/Math_FR_P3_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية-لغة أجنبية أولى",
+         "books": [
+          {
+           "id": "English_language_prim3_t1-5570463f",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary3/Term1/StudentBook/English_language_prim3_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية",
+         "books": [
+          {
+           "id": "Arabic_language_prim3_t1-e2d7c110",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary3/Term1/StudentBook/Arabic_language_prim3_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        }
+       ],
+       "status": "ready"
+      },
+      {
+       "name": "الفصل الدراسي الثاني",
+       "status": "pending",
+       "subjects": []
+      }
+     ],
+     "status": "ready"
+    },
+    {
+     "name": "الصف الرابع الابتدائي",
+     "terms": [
+      {
+       "name": "الفصل الدراسي الأول",
+       "subjects": [
+        {
+         "name": "التربية الدينية الإسلامية",
+         "books": [
+          {
+           "id": "Islamic_religion_prim4_t1-25de3f74",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Islamic_religion_prim4_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الدينية المسيحية",
+         "books": [
+          {
+           "id": "Cristian_religion_prim4_t1-a2f6f274",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Cristian_religion_prim4_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية المسرحية",
+         "books": [
+          {
+           "id": "Theater_prim4_t1-c68b7428",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Theater_prim4_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الدراسات الاجتماعية",
+         "books": [
+          {
+           "id": "Social_studies_prim4_t1-d10ff8fb",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Social_studies_prim4_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Math_EN_P4_T1-46454b47",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Math_EN_P4_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة العربية",
+         "books": [
+          {
+           "id": "Math_Ar_prim4_t1-931cd1b7",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Math_Ar_prim4_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Math_FR_P4_T1-16bb33a2",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Math_FR_P4_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Science_EN_PRIM4_Tr1-b8fe34fc",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Science_EN_PRIM4_Tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم باللغة العربية",
+         "books": [
+          {
+           "id": "Science_Ar_prim4_t1-59ee548b",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Science_Ar_prim4_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Science_FR_prim4_TR1-84e6bce9",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Science_FR_prim4_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية-لغة أجنبية أولى",
+         "books": [
+          {
+           "id": "English_language_prim4_t1-ed8f1635",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/English_language_prim4_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية",
+         "books": [
+          {
+           "id": "Arabic_language_prim4_t1-226d3338",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Arabic_language_prim4_t1.pdf"
+          },
+          {
+           "id": "index_html-884660ed",
+           "title": "محتوى تفاعلي",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/InteractiveContent/Arabic_prim4_t1/index.html"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "المكتبات ومهارات البحث",
+         "books": [
+          {
+           "id": "Libraries_prim4_t1-be45c1e9",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Libraries_prim4_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "تكنولوجيا المعلومات والاتصالات باللغة العربية",
+         "books": [
+          {
+           "id": "ICT_ARABIC_Prim4_TR1-9cff639a",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/ICT_ARABIC_Prim4_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "مهارات إدارة الأسرة وريادة الأعمال",
+         "books": [
+          {
+           "id": "Family_management_Prim4_TR1-6f8dad07",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Family_management_Prim4_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "مهارات الزراعة وريادة الأعمال",
+         "books": [
+          {
+           "id": "Farming_skills_prim4_t1-c0fcc403",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Farming_skills_prim4_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        }
+       ],
+       "status": "ready"
+      },
+      {
+       "name": "الفصل الدراسي الثاني",
+       "status": "pending",
+       "subjects": []
+      }
+     ],
+     "status": "ready"
+    },
+    {
+     "name": "الصف الخامس الابتدائي",
+     "terms": [
+      {
+       "name": "الفصل الدراسي الأول",
+       "subjects": [
+        {
+         "name": "التربية الدينية الإسلامية",
+         "books": [
+          {
+           "id": "Islamic_prim5_tr1-743371a4",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/StudentBook/Islamic_prim5_tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الدينية المسيحية",
+         "books": [
+          {
+           "id": "Cristian_reliogion_prim5_t1-d5c75bcc",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/StudentBook/Cristian_reliogion_prim5_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية المسرحية",
+         "books": [
+          {
+           "id": "Theater_prim5_t1-55ed22c6",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/StudentBook/Theater_prim5_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الدراسات الاجتماعية",
+         "books": [
+          {
+           "id": "Social_studies_prim5_t1-9d392fa6",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/StudentBook/Social_studies_prim5_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Math_EN_prim5_t1-7f1f3ec9",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/StudentBook/Math_EN_prim5_t1.pdf"
+          },
+          {
+           "id": "index_html-f0040f21",
+           "title": "محتوى تفاعلي",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/InteractiveContent/Math_prim5_t1/index.html"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة العربية",
+         "books": [
+          {
+           "id": "Math_Ar_prim5_t1-0540ffbe",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/StudentBook/Math_Ar_prim5_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Math_FR_prim5_TR1-c3f856c2",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/StudentBook/Math_FR_prim5_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Science_EN_Prim5_TR1-2429b0ec",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/StudentBook/Science_EN_Prim5_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم باللغة العربية",
+         "books": [
+          {
+           "id": "Science_Ar_prim5_t1-2c104638",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/StudentBook/Science_Ar_prim5_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Science_FR_prim5_TR1-62719dab",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/StudentBook/Science_FR_prim5_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية-لغة أجنبية أولى",
+         "books": [
+          {
+           "id": "English_language_prim5_t1-6ebda3ca",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/StudentBook/English_language_prim5_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية",
+         "books": [
+          {
+           "id": "Arabic_langugae_prim5_t1-a193a2eb",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/StudentBook/Arabic_langugae_prim5_t1.pdf"
+          },
+          {
+           "id": "index_html-23bd2a18",
+           "title": "محتوى تفاعلي",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/InteractiveContent/Arabic_prim5_t1/index.html"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "المكتبات ومهارات البحث",
+         "books": [
+          {
+           "id": "Libraries_prim5_t1-c03275d6",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/StudentBook/Libraries_prim5_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "تكنولوجيا المعلومات والاتصالات باللغة العربية",
+         "books": [
+          {
+           "id": "ICT_ARABIC_Prim5_TR1-2a7312d6",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/StudentBook/ICT_ARABIC_Prim5_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "مهارات إدارة الأسرة وريادة الأعمال",
+         "books": [
+          {
+           "id": "Family_management_Prim5_TR1-11cbe6d1",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/StudentBook/Family_management_Prim5_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "مهارات الزراعة وريادة الأعمال",
+         "books": [
+          {
+           "id": "Farming_skills_prim5_t1-464497ba",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/StudentBook/Farming_skills_prim5_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        }
+       ],
+       "status": "ready"
+      },
+      {
+       "name": "الفصل الدراسي الثاني",
+       "status": "pending",
+       "subjects": []
+      }
+     ],
+     "status": "ready"
+    },
+    {
+     "name": "الصف السادس الابتدائي",
+     "terms": [
+      {
+       "name": "الفصل الدراسي الأول",
+       "subjects": [
+        {
+         "name": "الإعلام التربوى",
+         "books": [
+          {
+           "id": "Educational_Media_prim6_t1-a8f330c0",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Educational_Media_prim6_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الدينية الإسلامية",
+         "books": [
+          {
+           "id": "Islamic_Education_Primary6_T1-34f4b858",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Islamic_Education_Primary6_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الدينية المسيحية",
+         "books": [
+          {
+           "id": "Christian_Education_Primary6_T1-9e06c146",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Christian_Education_Primary6_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الدراسات الاجتماعية",
+         "books": [
+          {
+           "id": "Social_Studies_Primary6_T1-72df7e81",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Social_Studies_Primary6_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Math_EN_P6_T1-45a94dc8",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Math_EN_P6_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة العربية",
+         "books": [
+          {
+           "id": "Math_Primary6_T1-ecd9f1ef",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Math_Primary6_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Math_FR_P6_T1-2992671f",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Math_FR_P6_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Science_EN_prim6_TR1-deb37aa4",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Science_EN_prim6_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم باللغة العربية",
+         "books": [
+          {
+           "id": "Science_Primary6_T1-ce414ee0",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Science_Primary6_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Science_FR_prim6_TR1-dcb66c04",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Science_FR_prim6_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية",
+         "books": [
+          {
+           "id": "index_html-e40fbdd9",
+           "title": "محتوى تفاعلي",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/InteractiveContent/English_prim6_t1/index.html"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية-لغة أجنبية أولى",
+         "books": [
+          {
+           "id": "English_Primary6_T1-34c25b5c",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/English_Primary6_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية",
+         "books": [
+          {
+           "id": "Arabic_Primary6_T1-709e4add",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Arabic_Primary6_T1.pdf"
+          },
+          {
+           "id": "index_html-8c4344fc",
+           "title": "محتوى تفاعلي",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/InteractiveContent/Arabic_prim6_t1/index.html"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "المكتبات ومهارات البحث",
+         "books": [
+          {
+           "id": "Libraries_prim6_t1-c38a0ea1",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Libraries_prim6_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "تكنولوجيا المعلومات والاتصالات باللغة العربية",
+         "books": [
+          {
+           "id": "ICT_ARABIC_Prim6_TR1-ad202850",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/ICT_ARABIC_Prim6_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "مهارات إدارة الأسرة وريادة الأعمال",
+         "books": [
+          {
+           "id": "Family_management_Prim6_TR1-60830ac9",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Family_management_Prim6_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "مهارات الزراعة وريادة الأعمال",
+         "books": [
+          {
+           "id": "Farming_skills_prim6_t1-43ce8093",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Farming_skills_prim6_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        }
+       ],
+       "status": "ready"
+      },
+      {
+       "name": "الفصل الدراسي الثاني",
+       "status": "pending",
+       "subjects": []
+      }
+     ],
+     "status": "ready"
+    }
+   ]
+  },
+  {
+   "id": "prep",
+   "name": "الإعدادية",
+   "source": "moe",
+   "grades": [
+    {
+     "name": "الصف الأول الإعدادي",
+     "terms": [
+      {
+       "name": "الفصل الدراسي الأول",
+       "subjects": [
+        {
+         "name": "الإعلام التربوي",
+         "books": [
+          {
+           "id": "Educational_media_Pep1_Tr1-7baf014e",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Educational_media_Pep1_Tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الدينية الإسلامية",
+         "books": [
+          {
+           "id": "Islamic_Education_Prep1_T1-033dce97",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Islamic_Education_Prep1_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الدينية المسيحية",
+         "books": [
+          {
+           "id": "Christian_Education_Prep1_T1-e354fa48",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Christian_Education_Prep1_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية المسرحية",
+         "books": [
+          {
+           "id": "Thetar_prep1_Tr1-6084487d",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Thetar_prep1_Tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الدراسات الاجتماعية",
+         "books": [
+          {
+           "id": "Social_Studies_Prep1_T1-278784aa",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Social_Studies_Prep1_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Math_EN_Prp1_T1-e307e9e4",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_EN_Prp1_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة العربية",
+         "books": [
+          {
+           "id": "Math_Prep1_T1-a3ab6375",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Math_Prep1_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Science_EN_Prp1_TR1_-e3cbff3b",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Science_EN_Prp1_TR1..pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم باللغة العربية",
+         "books": [
+          {
+           "id": "Science_Prep1_T1-fe41cfcd",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Science_Prep1_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Science_FR_Prp1_TR1-c7764d67",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Science_FR_Prp1_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الكمبيوتر وتكنولوجيا المعلومات والاتصالات باللغة العربية",
+         "books": [
+          {
+           "id": "ICT_ARABIC_Prp1_TR1-69feabfd",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/ICT_ARABIC_Prp1_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية-لغة أجنبية أولى",
+         "books": [
+          {
+           "id": "English_Prep1_T1-049c6f72",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/English_Prep1_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "English_sec_lang_prep1_t1-a6c6d9e8",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/English_sec_lang_prep1_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية",
+         "books": [
+          {
+           "id": "Arabic_Prep1_T1-63188d0e",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Arabic_Prep1_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة اليابانية-لغة أجنبية ثانية - بطاقة هيراجانا/كاتاكانا",
+         "books": [
+          {
+           "id": "Hiragana_Katakana_Card_xlsx-e8aee351",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Japanese_language_Prep1_T1/Hiragana_Katakana_Card.xlsx"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة اليابانية-لغة أجنبية ثانية - صوتيات",
+         "books": [
+          {
+           "id": "EJS_G7_audio_rar-f38ad707",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Japanese_language_Prep1_T1/EJS_G7_audio.rar"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة اليابانية-لغة أجنبية ثانية - فيديو",
+         "books": [
+          {
+           "id": "G7_Can_d0_Video_rar-b6ef5dd7",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Japanese_language_Prep1_T1/G7_Can_d0_Video.rar"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة اليابانية-لغة أجنبية ثانية - كتاب الطالب",
+         "books": [
+          {
+           "id": "TEXTBOOK-2f86eaf4",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Japanese_language_Prep1_T1/TEXTBOOK.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة اليابانية-لغة أجنبية ثانية - كراسة التدريبات",
+         "books": [
+          {
+           "id": "EJSWorkbook-33df27a2",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Japanese_language_Prep1_T1/EJSWorkbook.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "المكتبات ومهارات البحث",
+         "books": [
+          {
+           "id": "Librarie_research_skills_prep1_Tr1-3fb4c760",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Librarie_research_skills_prep1_Tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "مهارات الصناعة وريادة الأعمال",
+         "books": [
+          {
+           "id": "Industry_Skills_prep1_t1-2fc3b719",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Industry_Skills_prep1_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        }
+       ],
+       "status": "ready"
+      },
+      {
+       "name": "الفصل الدراسي الثاني",
+       "status": "pending",
+       "subjects": []
+      }
+     ],
+     "status": "ready"
+    },
+    {
+     "name": "الصف الثاني الإعدادي",
+     "terms": [
+      {
+       "name": "الفصل الدراسي الأول",
+       "subjects": [
+        {
+         "name": "التربية الدينية الإسلامية",
+         "books": [
+          {
+           "id": "Islamic_religion_prep2_t1-6532662b",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Islamic_religion_prep2_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الدينية المسيحية",
+         "books": [
+          {
+           "id": "Cristian_religion_prep2_t1-759399d4",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Cristian_religion_prep2_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الدراسات الاجتماعية",
+         "books": [
+          {
+           "id": "Social_studies_prep2_t1-792b6675",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Social_studies_prep2_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Math_EN_Prp2_T1-f8af4472",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_EN_Prp2_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة العربية",
+         "books": [
+          {
+           "id": "Math_Ar_prep2_t1-c7f53d9d",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_Ar_prep2_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Math_FR_Prp2_T1-c16d6079",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Math_FR_Prp2_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Science_EN_Pep2_T1-153794bd",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Science_EN_Pep2_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم باللغة العربية",
+         "books": [
+          {
+           "id": "Science_Ar_prep2_t1-727bfdaf",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Science_Ar_prep2_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Science_FR_Pep2_T1-7ba34503",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Science_FR_Pep2_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الكمبيوتر وتكنولوجيا المعلومات والاتصالات باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "ICT_EN_Prp2_Tr1-02b1723d",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/ICT_EN_Prp2_Tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الكمبيوتر وتكنولوجيا المعلومات والاتصالات باللغة العربية",
+         "books": [
+          {
+           "id": "ICT_ARABIC_Prp2_TR1-dca4f2bb",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/ICT_ARABIC_Prp2_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية-لغة أجنبية أولى",
+         "books": [
+          {
+           "id": "English_language_prep2_t1-df670b02",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/English_language_prep2_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "English_sec_lang_prep2_t1-493ec12d",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/English_sec_lang_prep2_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإيطالية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "Italiano_prep2_t1-1fe8bde7",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Italiano_prep2_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية",
+         "books": [
+          {
+           "id": "Arabic_language_prep2_t1-c5d3bdb7",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Arabic_language_prep2_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "المكتبات ومهارات البحث",
+         "books": [
+          {
+           "id": "Libraries_2prep_tr1-56ecb9dd",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Libraries_2prep_tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "مهارات الزراعة وريادة الأعمال",
+         "books": [
+          {
+           "id": "Agriculture_2_Preparatory_TR1-02222503",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Agriculture_2_Preparatory_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "مهارات الصناعة وريادة الأعمال",
+         "books": [
+          {
+           "id": "Industry_Prep2_T1-fdcc06de",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Industry_Prep2_T1.pdf"
+          }
+         ],
+         "status": "ready"
+        }
+       ],
+       "status": "ready"
+      },
+      {
+       "name": "الفصل الدراسي الثاني",
+       "status": "pending",
+       "subjects": []
+      }
+     ],
+     "status": "ready"
+    },
+    {
+     "name": "الصف الثالث الإعدادي",
+     "terms": [
+      {
+       "name": "الفصل الدراسي الأول",
+       "subjects": [
+        {
+         "name": "الإعلام التربوى",
+         "books": [
+          {
+           "id": "Edu_media_prep3_t1-4c7615d0",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/Edu_media_prep3_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الدينية الإسلامية",
+         "books": [
+          {
+           "id": "Islamic_religion_prep3_t1-764bcd79",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/Islamic_religion_prep3_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الدينية المسيحية",
+         "books": [
+          {
+           "id": "Cristian_Prp3_Tr1-6427cbf5",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/Cristian_Prp3_Tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية المسرحية",
+         "books": [
+          {
+           "id": "Theatre_Edu_prep3_t1-a2c6795b",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/Theatre_Edu_prep3_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الدراسات الاجتماعية",
+         "books": [
+          {
+           "id": "Social_studies_prep3_t1-f35af77b",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/Social_studies_prep3_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Math_EN_prep3_t1-17129779",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/Math_EN_prep3_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة العربية",
+         "books": [
+          {
+           "id": "Math_Ar_prep3_t1-6c59656b",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/Math_Ar_prep3_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Math_fr_prep3_t1-c47c64a1",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/Math_fr_prep3_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Science_EN_Prp3_TR1-54d8482d",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/Science_EN_Prp3_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم باللغة العربية",
+         "books": [
+          {
+           "id": "Science_AR_Prp3_Tr1-341d2c19",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/Science_AR_Prp3_Tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Science_FR_Prp3_TR1-ab8d1b90",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/Science_FR_Prp3_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الكمبيوتر وتكنولوجيا المعلومات والاتصالات باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "ICT_EN_Prp3_TR1-20209a82",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/ICT_EN_Prp3_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الكمبيوتر وتكنولوجيا المعلومات والاتصالات باللغة العربية",
+         "books": [
+          {
+           "id": "ICT_ARABIC_Prp3_TR1-95bf968f",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/ICT_ARABIC_Prp3_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية-لغة أجنبية أولى",
+         "books": [
+          {
+           "id": "English_language_prep3_t1-8374f4a1",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/English_language_prep3_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "English_sec_lang_prep3_t1-dd8bf362",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/English_sec_lang_prep3_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية",
+         "books": [
+          {
+           "id": "Arabic_language_prep3_t1-6dacb2ed",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/Arabic_language_prep3_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        }
+       ],
+       "status": "ready"
+      },
+      {
+       "name": "الفصل الدراسي الثاني",
+       "status": "pending",
+       "subjects": []
+      }
+     ],
+     "status": "ready"
+    }
+   ]
+  },
+  {
+   "id": "secondary",
+   "name": "الثانوي العام",
+   "source": "moe",
+   "grades": [
+    {
+     "name": "الصف الأول الثانوي",
+     "terms": [
+      {
+       "name": "الفصل الدراسي الأول",
+       "subjects": [
+        {
+         "name": "البرمجة والذكاء الاصطناعي باللغة الانجليزية",
+         "books": [
+          {
+           "id": "ICT_EN__Sec1_Tr1-fc41125e",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/ICT_EN__Sec1_Tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "البرمجة والذكاء الاصطناعي باللغة العربية",
+         "books": [
+          {
+           "id": "ICT_AR__Sec1_Tr1-e8442ec8",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/ICT_AR__Sec1_Tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التاريخ",
+         "books": [
+          {
+           "id": "History_Sec1_Tr1-49373c3e",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الدينية الإسلامية",
+         "books": [
+          {
+           "id": "deen_islamy_1sec_t1_t2-8259a8fa",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/deen_islamy_1sec_t1_t2.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الدينية المسيحية",
+         "books": [
+          {
+           "id": "Christian_1sec_t1-8174a439",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/Christian_1sec_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Mathematics_EN_Tr1_Secondary-f62a113e",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/Mathematics_EN_Tr1_Secondary.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة العربية",
+         "books": [
+          {
+           "id": "Mathematics_AR_Tr1_Secondary-e023fd7c",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/Mathematics_AR_Tr1_Secondary.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Mathematics_FR_Tr1_Secondary-5293286a",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/Mathematics_FR_Tr1_Secondary.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم المتكاملة باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "integratedscience_EN_1_Secondary_TR1-5ab8db8f",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/integratedscience_EN_1_Secondary_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم المتكاملة باللغة العربية",
+         "books": [
+          {
+           "id": "integratedscience_ARABIC_1_Secondary_TR1-3318e48c",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/integratedscience_ARABIC_1_Secondary_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "العلوم المتكاملة باللغة الفرنسية",
+         "books": [
+          {
+           "id": "integratedscience_FR_1_Secondary_TR1-f0dfe949",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/integratedscience_FR_1_Secondary_TR1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الفلسفة والمنطق",
+         "books": [
+          {
+           "id": "Philosophy_and_Logic_Tr1_1sec-ce548e98",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/Philosophy_and_Logic_Tr1_1sec.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الألمانية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "Deutschl_anguage_Sec1_Tr1-484f026f",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/Deutschl_anguage_Sec1_Tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإسبانية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "Espanol_language_Sec1_Tr1-00d6fb87",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/Espanol_language_Sec1_Tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية-لغة أجنبية أولى",
+         "books": [
+          {
+           "id": "English_1sec_t1-65b7e3e2",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/English_1sec_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "English_second_language_secondary1-287e2ca2",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/English_second_language_secondary1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإيطالية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "Italiano_language_Sec1_Tr1-8fb09aba",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/Italiano_language_Sec1_Tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية",
+         "books": [
+          {
+           "id": "arabic_1sec_t1-5a672426",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/arabic_1sec_t1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية-القصة",
+         "books": [
+          {
+           "id": "Arabic_language_STORY_Sec1_Tr1-b17908e8",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/Arabic_language_STORY_Sec1_Tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية-القواعد الأساسية للنحو والصرف",
+         "books": [
+          {
+           "id": "naho_general_TR1_1sec-c0f5f21a",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/naho_general_TR1_1sec.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الفرنسية-لغة أجنبية أولى",
+         "books": [
+          {
+           "id": "Premiere_langue_francaise_Sec1_Tr1_pdf-5fad8b0f",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/Premiere_langue_francaise_Sec1_Tr1.pdf.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الفرنسية-لغة أجنبية أولى-القصة",
+         "books": [
+          {
+           "id": "Premiere_langue_francaise_STORY_Sec1_Tr1-2c8b718a",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/Premiere_langue_francaise_STORY_Sec1_Tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الفرنسية-لغة أجنبية أولى-كراسة التدريبات",
+         "books": [
+          {
+           "id": "Premiere_langue_francaise_WB_Sec1_Tr1-b5841aba",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/Premiere_langue_francaise_WB_Sec1_Tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الفرنسية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "Une_deuxieme_langue_francaise_Sec1_Tr1-99f59e77",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/Une_deuxieme_langue_francaise_Sec1_Tr1.pdf"
+          }
+         ],
+         "status": "ready"
+        }
+       ],
+       "status": "ready"
+      },
+      {
+       "name": "الفصل الدراسي الثاني",
+       "status": "pending",
+       "subjects": []
+      }
+     ],
+     "status": "ready"
+    },
+    {
+     "name": "الصف الثاني الثانوي",
+     "terms": [
+      {
+       "name": "الفصل الدراسي الأول",
+       "subjects": [
+        {
+         "name": "التاريخ",
+         "books": [
+          {
+           "id": "History_Sec2_Tr1-520e35f1",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الدينية الإسلامية",
+         "books": [
+          {
+           "id": "Islamic_religion_Sec2_Tr1-bb27c5d8",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Islamic_religion_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الدينية المسيحية",
+         "books": [
+          {
+           "id": "Christian_religion_Sec2_Tr1-b40fc6c0",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Christian_religion_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات البحتة باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "pure_Mathematics_ENGLISH_Sec2_Tr1-a5ee471c",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/pure_Mathematics_ENGLISH_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات البحتة باللغة العربية",
+         "books": [
+          {
+           "id": "pure_Mathematics_ARABIC_Sec2_Tr1-064ed60b",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/pure_Mathematics_ARABIC_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات البحتة باللغة الفرنسية",
+         "books": [
+          {
+           "id": "pure_Mathematics_FR_Sec2_Tr1-ed7da2cb",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/pure_Mathematics_FR_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات العامة باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "General_Mathematics_ENGLISH_Sec2_Tr1-587ab6b9",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/General_Mathematics_ENGLISH_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات العامة باللغة العربية",
+         "books": [
+          {
+           "id": "General_Mathematics_ARABIC_Sec2_Tr1-ce9c13b6",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/General_Mathematics_ARABIC_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الفيزياء باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Physics_EN_Secondary2_TR1-6a4284ab",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Physics_EN_Secondary2_TR1.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_bio",
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الفيزياء باللغة العربية",
+         "books": [
+          {
+           "id": "Physics_Arabic_2_Secondary_TR1-133d3e86",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Physics_Arabic_2_Secondary_TR1.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_bio",
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الفيزياء باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Physics_F_Secondary2_TR1-1daddf6b",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Physics_F_Secondary2_TR1.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_bio",
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الكيمياء باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "chemistry_English_Sec2_TR1-25fc73d9",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/chemistry_English_Sec2_TR1.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_bio",
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الكيمياء باللغة العربية",
+         "books": [
+          {
+           "id": "Chemistry_Arabic_2_Secondary_TR1-17cac837",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Chemistry_Arabic_2_Secondary_TR1.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_bio",
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الكيمياء باللغة الفرنسية",
+         "books": [
+          {
+           "id": "chemistry_FR_Sec2_TR1-d0cd6cf4",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/chemistry_FR_Sec2_TR1.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_bio",
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الألمانية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "Deutsch_language_Sec2_Tr1-4da20e8d",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Deutsch_language_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإسبانية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "Espanol_language_Sec2_Tr1-b946fe1d",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Espanol_language_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية-لغة أجنبية أولى",
+         "books": [
+          {
+           "id": "English_language_2sec_t1-f9040afa",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/English_language_2sec_t1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "English_second_language_secondary2-61a17868",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/English_second_language_secondary2.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإيطالية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "Italiano_language_Sec2_Tr1-9a7d7596",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Italiano_language_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية",
+         "books": [
+          {
+           "id": "Arabic_language_Sec2_Tr1-f0455482",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Arabic_language_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية-القصة",
+         "books": [
+          {
+           "id": "Arabic_language_Story_Sec2_Tr1-811902e7",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Arabic_language_Story_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية-القواعد الأساسية للنحو والصرف",
+         "books": [
+          {
+           "id": "naho_general_TR1_1sec-c0f5f21a",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/naho_general_TR1_1sec.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الفرنسية-لغة أجنبية أولى",
+         "books": [
+          {
+           "id": "Premiere_langue_francaise_SB_Sec2_Tr1-125-aeef4702",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Premiere_langue_francaise_SB_Sec2_Tr1-125.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الفرنسية-لغة أجنبية أولى-القصة",
+         "books": [
+          {
+           "id": "Premiere_langue_francaise_STORY_Sec2_Tr1-3b21f82a",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Premiere_langue_francaise_STORY_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الفرنسية-لغة أجنبية أولى-كراسة التدريبات",
+         "books": [
+          {
+           "id": "Premiere_langue_francaise_WB_Sec2_Tr1-f618408d",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Premiere_langue_francaise_WB_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الفرنسية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "Une_deuxieme_langue_francaise_Sec2_Tr1-838c458b",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Une_deuxieme_langue_francaise_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "المواطنة وحقوق الإنسان",
+         "books": [
+          {
+           "id": "Citizenship_and_Human_Rights_Sec2_Tr1-b82a08ff",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Citizenship_and_Human_Rights_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "تطبيقات الرياضيات باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Application_Mathematics_EN_Sec2_Tr1-11a879ed",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Application_Mathematics_EN_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "تطبيقات الرياضيات باللغة العربية",
+         "books": [
+          {
+           "id": "Application_Mathematics_AR_Sec2_Tr1-10b166a4",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Application_Mathematics_AR_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "تطبيقات الرياضيات باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Application_des_Mathematiques_FR_Sec2_Tr1-f4a077a1",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Application_des_Mathematiques_FR_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "تكنولوجيا المعلومات والاتصالات باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "ICT_En_SEC2_Tr1-36f27b6a",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/ICT_En_SEC2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "تكنولوجيا المعلومات والاتصالات باللغة العربية",
+         "books": [
+          {
+           "id": "ICT_AR_SEC2_Tr1-7b378170",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/ICT_AR_SEC2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "جغرافيا التنمية",
+         "books": [
+          {
+           "id": "Geography_Sec2_Tr1-362b75c9",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Geography_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "arts"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "علم النفس والاجتماع",
+         "books": [
+          {
+           "id": "Psychologyand_sociology_Sec2_Tr1-aa24fd44",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Psychologyand_sociology_Sec2_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "arts"
+         ],
+         "status": "ready"
+        }
+       ],
+       "status": "ready"
+      },
+      {
+       "name": "الفصل الدراسي الثاني",
+       "status": "pending",
+       "subjects": []
+      }
+     ],
+     "status": "ready"
+    },
+    {
+     "name": "الصف الثالث الثانوي",
+     "terms": [
+      {
+       "name": "الفصل الدراسي الأول",
+       "subjects": [
+        {
+         "name": "الأحياء باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Biology_English_Sec3-33d3a4a2",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Biology_English_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_bio"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الأحياء باللغة العربية",
+         "books": [
+          {
+           "id": "Biology_ARABIC_Sec3-35336bea",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Biology_ARABIC_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_bio"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الأحياء باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Biology_FR_Sec3-01c2086a",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Biology_FR_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_bio"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الإحصاء باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Statistics_English_Sec3-e699400c",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Statistics_English_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الإحصاء باللغة العربية",
+         "books": [
+          {
+           "id": "Statistics_Arabic_Sec3-e23186cf",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Statistics_Arabic_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الإحصاء باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Statistics_Fr_Sec3-ff56459e",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Statistics_Fr_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التاريخ",
+         "books": [
+          {
+           "id": "History_Sec3-7bf1a5d9",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "arts"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الدينية الإسلامية",
+         "books": [
+          {
+           "id": "Islamic_religion_Sec3-fdfecb55",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Islamic_religion_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الدينية المسيحية",
+         "books": [
+          {
+           "id": "Christian_religion_Sec3-3c70e704",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Christian_religion_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "التربية الوطنية",
+         "books": [
+          {
+           "id": "National_Education_Sec3_tr1-4b46115e",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/National_Education_Sec3_tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الجغرافيا السياسية",
+         "books": [
+          {
+           "id": "Geography_Sec3-4c567772",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Geography_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "arts"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات البحتة باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "pure_Mathematics_ENGLISH_Sec3-b3662612",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/pure_Mathematics_ENGLISH_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات البحتة باللغة العربية",
+         "books": [
+          {
+           "id": "pure_Mathematics_ARABIC_Sec3-d0da8fbb",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/pure_Mathematics_ARABIC_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات البحتة باللغة الفرنسية",
+         "books": [
+          {
+           "id": "pure_Mathematics_FRENCH_Sec3-02395920",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/pure_Mathematics_FRENCH_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات التطبيقية باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "applied_Mathematics_ENGLISH_Sec3-b5b2534d",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/applied_Mathematics_ENGLISH_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات التطبيقية باللغة العربية",
+         "books": [
+          {
+           "id": "applied_Mathematics_ARABIC_Sec3-7abd6ee3",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/applied_Mathematics_ARABIC_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الرياضيات التطبيقية باللغة الفرنسية",
+         "books": [
+          {
+           "id": "applied_Mathematics_FRENCH_Sec3-f46a689a",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/applied_Mathematics_FRENCH_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الفيزياء باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Physics_English_Sec3-642f4c7d",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Physics_English_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_bio",
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الفيزياء باللغة العربية",
+         "books": [
+          {
+           "id": "Physics_Arabic_Sec3-551f870b",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Physics_Arabic_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_bio",
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الفيزياء باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Physics_French_Sec3-4279fa60",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Physics_French_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_bio",
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الكيمياء باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "Chemistry_English_Sec3-00296421",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Chemistry_English_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_bio",
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الكيمياء باللغة العربية",
+         "books": [
+          {
+           "id": "Chemistry_Arabic_Sec3-92b7649f",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Chemistry_Arabic_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_bio",
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "الكيمياء باللغة الفرنسية",
+         "books": [
+          {
+           "id": "Chemistry_FR_Sec3-9ff197bf",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Chemistry_FR_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "sci_bio",
+          "sci_math"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الألمانية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "Deutsch_language_Sec3-f67c6e0a",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Deutsch_language_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإسبانية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "Espanol_language_Sec3-d0088d3e",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Espanol_language_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية-لغة أجنبية أولى",
+         "books": [
+          {
+           "id": "English_language_Sec3_tr1-6f5be01c",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/English_language_Sec3_tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإنجليزية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "English_Second_Language_SEC3_Tr1-3d6a1350",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/English_Second_Language_SEC3_Tr1.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الإيطالية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "Italiano_language_Sec3-cdbcf976",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Italiano_language_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية",
+         "books": [
+          {
+           "id": "Arabic_language_Sec3-67db1fa5",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Arabic_language_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية-القصة",
+         "books": [
+          {
+           "id": "Arabic_language_Story_Sec3-1b61597f",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Arabic_language_Story_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة العربية-القواعد الأساسية للنحو والصرف",
+         "books": [
+          {
+           "id": "Arabic_language_NAHO_Sec3-825da51e",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Arabic_language_NAHO_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الفرنسية-لغة أجنبية أولى",
+         "books": [
+          {
+           "id": "Premiere_langue_francaise_SB_Sec3-26facd72",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Premiere_langue_francaise_SB_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الفرنسية-لغة أجنبية أولى-القصة",
+         "books": [
+          {
+           "id": "Premiere_langue_francaise_Story_Sec3-ca100419",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Premiere_langue_francaise_Story_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الفرنسية-لغة أجنبية أولى-كراسة التدريبات",
+         "books": [
+          {
+           "id": "Premiere_langue_francaise_WB_Sec3-ed5f37ad",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Premiere_langue_francaise_WB_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "اللغة الفرنسية-لغة أجنبية ثانية",
+         "books": [
+          {
+           "id": "Une_deuxieme_langue_francaise_Sec3-fa8896e5",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Une_deuxieme_langue_francaise_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "تكنولوجيا المعلومات والاتصالات باللغة الإنجليزية",
+         "books": [
+          {
+           "id": "ICT_EN_Sec3-9f687f0a",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/ICT_EN_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "تكنولوجيا المعلومات والاتصالات باللغة العربية",
+         "books": [
+          {
+           "id": "ICT_AR_Sec3-97e12f63",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/ICT_AR_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "common"
+         ],
+         "status": "ready"
+        },
+        {
+         "name": "علم النفس والاجتماع",
+         "books": [
+          {
+           "id": "Psychology_Sociology_Sec3-d7fe72e5",
+           "title": "كتاب الطالب",
+           "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Psychology_Sociology_Sec3.pdf"
+          }
+         ],
+         "tracks": [
+          "arts"
+         ],
+         "status": "ready"
+        }
+       ],
+       "status": "ready"
+      },
+      {
+       "name": "الفصل الدراسي الثاني",
+       "status": "pending",
+       "subjects": []
+      }
+     ],
+     "status": "ready"
+    }
+   ],
+   "tracks": {
+    "arts": "أدبي",
+    "sci_bio": "علمي علوم",
+    "sci_math": "علمي رياضة",
+    "common": "مواد مشتركة"
+   },
+   "track_grades": [
+    "الصف الثاني الثانوي",
+    "الصف الثالث الثانوي"
+   ]
+  }
+ ],
+ "status_note": "قيد المراجعة = مفيش محتوى متحقق بعد"
+}
