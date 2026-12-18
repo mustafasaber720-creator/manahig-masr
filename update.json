@@ -1,8 +1,8 @@
 {
- "versionCode": 44,
- "versionName": "3.23",
- "size": 103620,
+ "versionCode": 45,
+ "versionName": "3.24",
+ "size": 107716,
  "force": true,
- "apkUrl": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/v3.23/manahig-masr-3.23.apk",
- "notes": "عربي وإنجليزي تانية ابتدائي اتضافوا (١٠ دروس)، ورياضيات تانية ابتدائي كملت ١٣ درس. كل الدروس من GitHub والتطبيق بينزّل الدرس ولوحاته ويشغّلها من جوّاه"
+ "apkUrl": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/v3.24/manahig-masr-3.24.apk",
+ "notes": "رياضيات تانية ابتدائي كملت ١٧ درس (دروس الوقت والمدة الزمنية بخط زمني جديد)، وكل الدروس من GitHub والتطبيق بينزّلها ويشغّلها من جوّاه"
 }
