@@ -733,26 +733,34 @@
     {
      "id": "mth2-10",
      "n": 10,
-     "title": "قيد المراجعة",
-     "status": "pending"
+     "title": "الطرح الرأسي (الجزء الثاني)",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-10.m4a",
+     "size": 1708505,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-10.json"
     },
     {
      "id": "mth2-11",
      "n": 11,
-     "title": "قيد المراجعة",
-     "status": "pending"
+     "title": "الطرح الرأسي (الجزء الثالث)",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-11.m4a",
+     "size": 1702104,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-11.json"
     },
     {
      "id": "mth2-12",
      "n": 12,
-     "title": "قيد المراجعة",
-     "status": "pending"
+     "title": "الطرح الرأسي (الجزء الرابع)",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-12.m4a",
+     "size": 1416882,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-12.json"
     },
     {
      "id": "mth2-13",
      "n": 13,
-     "title": "قيد المراجعة",
-     "status": "pending"
+     "title": "العلاقة بين الطرح والجمع",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-13.m4a",
+     "size": 1374673,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/mth2-13.json"
     }
    ]
   },
@@ -1207,6 +1215,106 @@
      "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel2-08.m4a",
      "size": 2020611,
      "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/rel2-08.json"
+    }
+   ]
+  },
+  {
+   "key": "prim2-arabic",
+   "stage": "primary",
+   "grade": "الصف الثاني الابتدائي",
+   "term": "الفصل الدراسي الأول",
+   "subject": "اللغة العربية",
+   "note": "دروس صوتية على منهج الوزارة — الشرح بالمصري",
+   "lessons": [
+    {
+     "id": "arb2-01",
+     "n": 1,
+     "title": "اللغة العربية — الصف الثاني الابتدائي — الترم الأول",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/arb2-01.m4a",
+     "size": 1427052,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/arb2-01.json"
+    },
+    {
+     "id": "arb2-02",
+     "n": 2,
+     "title": "اللغة العربية — الصف الثاني الابتدائي — الترم الأول",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/arb2-02.m4a",
+     "size": 1352530,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/arb2-02.json"
+    },
+    {
+     "id": "arb2-03",
+     "n": 3,
+     "title": "اللغة العربية — الصف الثاني الابتدائي — الترم الأول",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/arb2-03.m4a",
+     "size": 1167235,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/arb2-03.json"
+    },
+    {
+     "id": "arb2-04",
+     "n": 4,
+     "title": "اللغة العربية — الصف الثاني الابتدائي — الترم الأول",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/arb2-04.m4a",
+     "size": 888420,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/arb2-04.json"
+    },
+    {
+     "id": "arb2-05",
+     "n": 5,
+     "title": "اللغة العربية — الصف الثاني الابتدائي — الترم الأول",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/arb2-05.m4a",
+     "size": 865793,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/arb2-05.json"
+    }
+   ]
+  },
+  {
+   "key": "prim2-english",
+   "stage": "primary",
+   "grade": "الصف الثاني الابتدائي",
+   "term": "الفصل الدراسي الأول",
+   "subject": "اللغة الإنجليزية-لغة أجنبية أولى",
+   "note": "دروس صوتية على منهج الوزارة — شرح بالإنجليزي",
+   "lessons": [
+    {
+     "id": "eng2-01",
+     "n": 1,
+     "title": "Classroom Greetings",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng2-01.m4a",
+     "size": 1630650,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng2-01.json"
+    },
+    {
+     "id": "eng2-02",
+     "n": 2,
+     "title": "Around the Classroom",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng2-02.m4a",
+     "size": 1686887,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng2-02.json"
+    },
+    {
+     "id": "eng2-03",
+     "n": 3,
+     "title": "Our Classroom Objects",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng2-03.m4a",
+     "size": 1662510,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng2-03.json"
+    },
+    {
+     "id": "eng2-04",
+     "n": 4,
+     "title": "Let's Write Together!",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng2-04.m4a",
+     "size": 1444682,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng2-04.json"
+    },
+    {
+     "id": "eng2-05",
+     "n": 5,
+     "title": "Colors and Shapes",
+     "url": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng2-05.m4a",
+     "size": 1512413,
+     "board": "https://github.com/mustafasaber720-creator/manahig-masr/releases/download/lessons-v1/eng2-05.json"
     }
    ]
   }
